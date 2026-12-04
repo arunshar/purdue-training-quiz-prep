@@ -145,10 +145,10 @@ The full account is in [REDTEAM_REPORT.md](REDTEAM_REPORT.md). The agents' own w
 
 ## Open items
 
-| ID | Question | Deck answer | What happened in 2026 | Next step |
-| :- | :- | :- | :- | :- |
-| `M9-Q9` | PPE for the band saw | "Hearing protection and safety glasses." (slide 13) | Reported wrong. Two options that add gloves were then reported wrong too | Deck answer alone with a screenshot, then the scene shop supervisor |
-| `M10-Q25` | Knot that joins two ropes | Sheet Bend (slide 37) | Reported wrong once. No record of which box was ticked | Deck answer alone with a screenshot, then the scene shop supervisor |
+- **`M9-Q9`, PPE for the band saw:** The deck answer is "Hearing protection and safety glasses." (slide 13). It was reported wrong, and two options that add gloves were then reported wrong too.
+- **`M10-Q25`, the knot that joins two ropes:** The deck answer is Sheet Bend (slide 37). It was reported wrong once, and there is no record of which box was ticked.
+
+For both, submit the deck answer alone with a screenshot of the ticked box. If it is marked wrong again, send the screenshot and the slide to the scene shop supervisor before using more attempts.
 
 Two further gaps remain. The miter saw and ShopBot decks were never obtained, so those 16 entries rest on outside sources and inference. The [renewal watch list](skill/purdue-compliance-quiz-prep/references/renewal-watch-list.md) says whom to ask for the decks and which rules may have changed since December 2026.
 
