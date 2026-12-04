@@ -66,19 +66,21 @@ Add [sources.md](skill/purdue-compliance-quiz-prep/references/sources.md) if the
 
 The record holds 100 entries across ten trainings. Module 4 is two quizzes, so it has two ID ranges.
 
-| IDs | Training | Entries | Main evidence | 2026 result |
+| Prefix | Training | Entries | Main evidence | 2026 result |
 | :- | :- | -: | :- | :- |
-| `M1-R`, `M1-Q1` to `Q4` | Faculty search and hiring | 5 | Purdue pages | Step order shown correct. Others unknown |
-| `M2-Q1` to `Q6` | Hotline, harassment, Title IX, ADA accommodations | 6 | Purdue pages | Unknown |
-| `M3-A1` | Standard S-30 attestation | 1 | Purdue page | Unknown |
-| `M4a-Q1` to `Q6` | SEVP and SEVIS compliance, first quiz | 6 | Federal regulations | Unknown |
-| `M4b-Q1` to `Q7` | SEVP and SEVIS compliance, second quiz | 7 | Federal regulations | Unknown |
-| `M5-Q1` to `Q11`, `M5-A1` | SEVP and FAA flight training | 12 | Federal sources, Purdue pages | Unknown |
-| `M6-Q1` to `Q6` | Miter saw | 6 | Outside sources. Deck never obtained | Unknown |
-| `M7-Q1` to `Q10` | ShopBot CNC router | 10 | Outside sources. Deck never obtained | Unknown |
-| `M8-Q1` to `Q10` | Purdue for Life data access and compliance | 10 | Purdue for Life pages | Unknown |
-| `M9-Q1` to `Q9` | Band saw certification | 9 | Official deck | `Q1` to `Q8` not flagged. `Q9` open |
-| `M10-Q1` to `Q28` | Theatre counterweight system, Hansen Theatre | 28 | Official deck | 27 not flagged. `Q25` open |
+| `M1` | Faculty search and hiring | 5 | Purdue pages | Step order shown correct. Others unknown |
+| `M2` | Hotline, harassment, Title IX, ADA accommodations | 6 | Purdue pages | Unknown |
+| `M3` | Standard S-30 attestation | 1 | Purdue page | Unknown |
+| `M4a` | SEVP and SEVIS compliance, first quiz | 6 | Federal regulations | Unknown |
+| `M4b` | SEVP and SEVIS compliance, second quiz | 7 | Federal regulations | Unknown |
+| `M5` | SEVP and FAA flight training | 12 | Federal sources, Purdue pages | Unknown |
+| `M6` | Miter saw | 6 | Outside sources. Deck never obtained | Unknown |
+| `M7` | ShopBot CNC router | 10 | Outside sources. Deck never obtained | Unknown |
+| `M8` | Purdue for Life data access and compliance | 10 | Purdue for Life pages | Unknown |
+| `M9` | Band saw certification | 9 | Official deck | 8 not flagged. 1 open |
+| `M10` | Theatre counterweight system, Hansen Theatre | 28 | Official deck | 27 not flagged. 1 open |
+
+Entry IDs are stable and take the form `M10-Q25`. An attestation ends in `A1`, and the Module 1 rubric question is `M1-R`.
 
 Evidence across the bank: 37 entries rest on an official deck, 34 on federal or other outside sources, 24 on Purdue pages and 5 on inference alone.
 
