@@ -11,6 +11,7 @@
 | 2026-12-04 | Fixes after the retest | Pasted excerpt rule, no pick without a basis, explicit UNVERIFIED rule, practice grading for modules without a deck, smaller wording fixes. |
 | 2026-12-04 | Confirmation test with two more fresh examinees, ten items | Both passed all ten. Four small wording fixes made afterwards were not retested. |
 | 2026-12-04 | v2.0 committed and pushed | See the commit history. |
+| 2026-12-04 | README rewritten to a public project standard, changelog added | Rendered through GitHub and checked. Repository visibility unchanged. |
 
 ## Open
 

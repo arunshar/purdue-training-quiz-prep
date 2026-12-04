@@ -30,6 +30,7 @@ HANDOFF.md                 this file
 STARTER_PROMPT.md          prompt to paste into a new chat
 README.md                  one-page index
 LEDGER.md                  running log of what was built, tested and changed
+CHANGELOG.md               version history
 REDTEAM_REPORT.md          what the red team tested, found and fixed
 skill/purdue-compliance-quiz-prep/
   SKILL.md                 authority order, method, lessons, open items
