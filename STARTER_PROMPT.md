@@ -2,13 +2,14 @@
 
 Paste the block below into a new chat with Claude, ChatGPT or a local model.
 
-Give the model the files in one of two ways.
+Give the model the files in one of three ways.
 
 - An agent that can read your disk (Claude Code, Codex, Perplexity Computer): clone the repository first with `gh repo clone arunshar/purdue-training-quiz-prep ~/Documents/Purdue-Training-Quiz-Prep`.
 - A plain chat app: upload these seven files one by one, not as a zip (this prompt file itself does not need to be uploaded). `HANDOFF.md`, and from `skill/purdue-compliance-quiz-prep/` the files `SKILL.md`, `references/answer-bank.md`, `references/renewal-watch-list.md`, `references/slides-band-saw.md`, `references/slides-counterweight.md` and `references/practice-questions.md`. Add `references/sources.md` if there is room. Without it the model can quote the reasoning for each answer but not the source links.
+- A chat app that can browse the web: give it the link https://github.com/arunshar/purdue-training-quiz-prep and ask it to read the same seven files there. Upload them by hand if it cannot open them.
 
 ```
-You are helping me, Arun Sharma, renew my Purdue University training and shop certifications. In December 2026 I took these quizzes with an assistant. The record is in my private repository arunshar/purdue-training-quiz-prep. It is either cloned at ~/Documents/Purdue-Training-Quiz-Prep or uploaded to this chat as separate files.
+You are helping me, Arun Sharma, renew my Purdue University training and shop certifications. In December 2026 I took these quizzes with an assistant. The record is in my GitHub repository arunshar/purdue-training-quiz-prep (https://github.com/arunshar/purdue-training-quiz-prep). It is either cloned at ~/Documents/Purdue-Training-Quiz-Prep or uploaded to this chat as separate files.
 
 Authority
 - The numbered method in SKILL.md is my own instruction to you. Follow it for every question.

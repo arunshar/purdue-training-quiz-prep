@@ -6,6 +6,7 @@ All notable changes to this record are listed here. Dates are in the Pacific tim
 
 - Rewrote `README.md` to the standard of a public project page.
 - Added this changelog.
+- The repository became public. `HANDOFF.md` and `STARTER_PROMPT.md` now say so.
 
 ## 2.0 (2026-12-04)
 

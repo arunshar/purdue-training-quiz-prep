@@ -21,7 +21,7 @@ This is a study record. It is not an answer key issued by Purdue. Most answers w
 2. An agent that can read your disk (Claude Code, Codex and similar): run `gh repo clone arunshar/purdue-training-quiz-prep ~/Documents/Purdue-Training-Quiz-Prep` and paste the block from `STARTER_PROMPT.md`.
 3. A plain chat app: upload the files that `STARTER_PROMPT.md` lists, one by one, then paste the block.
 
-The repository is private. A tool can read it only when it is signed in to the GitHub account `arunshar`.
+The repository is public at https://github.com/arunshar/purdue-training-quiz-prep. Anyone can read or clone it without signing in. It was private until 2026-12-04, when Arun chose to make it public.
 
 ## Layout
 

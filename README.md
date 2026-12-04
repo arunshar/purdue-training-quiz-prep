@@ -41,7 +41,7 @@ Pick the route that matches the tool.
 **An agent that can read your disk** (Claude Code, Codex, Perplexity Computer):
 
 ```bash
-gh repo clone arunshar/purdue-training-quiz-prep ~/Documents/Purdue-Training-Quiz-Prep
+git clone https://github.com/arunshar/purdue-training-quiz-prep.git ~/Documents/Purdue-Training-Quiz-Prep
 ```
 
 Then paste the block from [STARTER_PROMPT.md](STARTER_PROMPT.md) into a new session.
